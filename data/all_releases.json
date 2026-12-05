@@ -1760,7 +1760,7 @@
         "state": "uploaded",
         "size": 208863323,
         "digest": "sha256:b0feee422f0450a2cec03bf383cd3422d0077beea2af32eb495b7595777ed074",
-        "download_count": 12,
+        "download_count": 13,
         "created_at": "2025-10-09T08:50:53Z",
         "updated_at": "2025-10-09T08:51:01Z",
         "browser_download_url": "https://github.com/rtaserver-wrt/RTA-WRT/releases/download/rtawrt-openwrt-24.10.3-09102025/RTA-WRT-OpenWrt-24.10.3-Broadcom_RaspberryPi_3B-Squashfs_Sysupgrade.img.gz"
@@ -4612,7 +4612,7 @@
         "state": "uploaded",
         "size": 254213472,
         "digest": "sha256:4611f4ac73ffc8338f05cff91aec218a849ad4c681bf5d6c4e52b60d7f59a2e8",
-        "download_count": 23,
+        "download_count": 24,
         "created_at": "2025-07-22T18:03:13Z",
         "updated_at": "2025-07-22T18:03:22Z",
         "browser_download_url": "https://github.com/rtaserver-wrt/RTA-WRT/releases/download/rtawrt-openwrt-24.10.2-23072025/RTA-WRT-OpenWrt-24.10.2-Broadcom_RaspberryPi_4B-Ext4_Sysupgrade.img.gz"
