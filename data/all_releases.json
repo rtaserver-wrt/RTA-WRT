@@ -2084,7 +2084,7 @@
         "state": "uploaded",
         "size": 222323738,
         "digest": "sha256:e0ed10bf8af4f06abc92dffef99c62555a1ec4d100dd3c3afb605595b114cf00",
-        "download_count": 12,
+        "download_count": 13,
         "created_at": "2025-10-09T08:49:01Z",
         "updated_at": "2025-10-09T08:49:10Z",
         "browser_download_url": "https://github.com/rtaserver-wrt/RTA-WRT/releases/download/rtawrt-openwrt-24.10.3-09102025/RTA-WRT-OpenWrt-24.10.3-X86_64_Generic_Squashfs_Combined.img.gz"
@@ -4972,7 +4972,7 @@
         "state": "uploaded",
         "size": 216951710,
         "digest": "sha256:065c7f1adbfc549660fb1ebb9c4737c9b601dd25842bcb543f9c13ea159131cb",
-        "download_count": 35,
+        "download_count": 36,
         "created_at": "2025-07-22T18:02:51Z",
         "updated_at": "2025-07-22T18:03:01Z",
         "browser_download_url": "https://github.com/rtaserver-wrt/RTA-WRT/releases/download/rtawrt-openwrt-24.10.2-23072025/RTA-WRT-OpenWrt-24.10.2-X86_64_Generic_Squashfs_Combined_EFI.img.gz"
